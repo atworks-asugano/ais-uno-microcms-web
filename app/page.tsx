@@ -4,11 +4,12 @@ import { TOP_NEWS_LIMIT } from '@/app/_constants';
 import NewsList from '@/app/_components/NewsList';
 import styles from './page.module.css';
 import ButtonLink from '@/app/_components/ButtonLink';
-
 export default async function Page() {
   const data = await getNewsList({
     limit: TOP_NEWS_LIMIT,
   });
+
+  console.log(data);
   return (
     <>
       <section className={styles.top}>

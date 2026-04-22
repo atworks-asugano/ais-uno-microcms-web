@@ -1,0 +1,30 @@
+# Example .gitignore template with comments
+
+# Node modules (for Node.js)
+# node_modules/
+
+# Python cache files
+# __pycache__/
+# *.pyc
+
+# Java build artifacts
+# target/
+# *.class
+
+# OS or editor files
+# .DS_Store
+# Thumbs.db
+
+# Logs
+# *.log
+
+# Environment files
+# .env
+
+# Coverage reports
+# coverage/
+# .coverage
+
+#ansible inventorys
+# inventory/*_hosts
+#*.retry

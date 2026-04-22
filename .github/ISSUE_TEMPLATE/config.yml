@@ -1,0 +1,7 @@
+# blank_issues_enabled: true に設定すれば、自由記述のIssue（テンプレートを使わない）が可能となる。false は自由記述禁止
+blank_issues_enabled: false
+#contact_links:
+#  - name: 外部問い合わせフォーム
+#    url: https://example.com/contact
+#    about: 外部からの連絡・相談はこのフォームをご利用ください
+
